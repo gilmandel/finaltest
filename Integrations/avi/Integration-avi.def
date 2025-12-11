@@ -1,0 +1,45 @@
+{
+  "IsAvailableForCommunity": false,
+  "Identifier": "avi",
+  "ShouldInstalledInSystem": false,
+  "Version": 2.0,
+  "DisplayName": "avi",
+  "Description": "",
+  "ImageBase64": null,
+  "SvgImage": null,
+  "IsCustom": true,
+  "PythonVersion": 3,
+  "IntegrationProperties": [],
+  "IntegrationSupportedActions": [
+    {
+      "Name": "test ping",
+      "Description": "",
+      "Id": 77,
+      "CreationTimeUnixTimeInMs": 1761636947197,
+      "ModificationTimeUnixTimeInMs": 1765449620279
+    },
+    {
+      "Name": "test2",
+      "Description": "",
+      "Id": 78,
+      "CreationTimeUnixTimeInMs": 1761722587606,
+      "ModificationTimeUnixTimeInMs": 1765449620279
+    }
+  ],
+  "Categories": [],
+  "HasConnectors": false,
+  "DocumentationLink": null,
+  "IsCertified": false,
+  "UploaderFullName": "Abraham Tavdish",
+  "PublishComment": null,
+  "UploaderEmail": "avitav@google.com",
+  "UploaderImageBase64": "",
+  "UploaderProfileLink": null,
+  "MinimumSystemVersion": 0.0,
+  "ProductionIntegrationIdentifier": null,
+  "Type": 0,
+  "Internal": false,
+  "Id": 0,
+  "CreationTimeUnixTimeInMs": 1761636931219,
+  "ModificationTimeUnixTimeInMs": 1761636931219
+}
