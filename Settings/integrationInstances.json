@@ -1,0 +1,74 @@
+[
+    {
+        "environment": "*",
+        "integrationIdentifier": "avi",
+        "settings": {
+            "instanceDescription": "test",
+            "instanceName": "avi_1",
+            "settings": [
+                {
+                    "integrationIdentifier": "avi",
+                    "propertyName": "AgentIdentifier",
+                    "propertyDescription": null,
+                    "propertyDisplayName": "Agent",
+                    "propertyType": 9,
+                    "isMandatory": false,
+                    "value": null,
+                    "integrationInstance": "7fdc53ee-d0ca-4254-894b-3cd91c3fdba0",
+                    "environment": null,
+                    "id": 3,
+                    "creationTimeUnixTimeInMs": 0,
+                    "modificationTimeUnixTimeInMs": 0
+                }
+            ]
+        }
+    },
+    {
+        "environment": "*",
+        "integrationIdentifier": "Tools",
+        "settings": {
+            "instanceDescription": "test",
+            "instanceName": "Tools_1",
+            "settings": [
+                {
+                    "integrationIdentifier": "Tools",
+                    "propertyName": "AgentIdentifier",
+                    "propertyDescription": null,
+                    "propertyDisplayName": "Agent",
+                    "propertyType": 9,
+                    "isMandatory": false,
+                    "value": null,
+                    "integrationInstance": "b908ed8e-58aa-47c6-89a2-26bc6362dbe0",
+                    "environment": null,
+                    "id": 4,
+                    "creationTimeUnixTimeInMs": 0,
+                    "modificationTimeUnixTimeInMs": 0
+                }
+            ]
+        }
+    },
+    {
+        "environment": "*",
+        "integrationIdentifier": "extension1",
+        "settings": {
+            "instanceDescription": null,
+            "instanceName": "extension1 - Default Instance",
+            "settings": [
+                {
+                    "integrationIdentifier": "extension1",
+                    "propertyName": "AgentIdentifier",
+                    "propertyDescription": null,
+                    "propertyDisplayName": "Agent",
+                    "propertyType": 9,
+                    "isMandatory": false,
+                    "value": null,
+                    "integrationInstance": "14518051-62c2-46cb-b327-1351777af225",
+                    "environment": null,
+                    "id": 0,
+                    "creationTimeUnixTimeInMs": 0,
+                    "modificationTimeUnixTimeInMs": 0
+                }
+            ]
+        }
+    }
+]
